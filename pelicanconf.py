@@ -41,9 +41,8 @@ LINKS = [
 
 # Social widget
 SOCIAL = (
-    ('Facebook', 'https://forums.lanik.us/'),
-    ('Youtube', 'https://forums.lanik.us/'),
-    ('LinkedIn', 'https://forums.lanik.us/'),
+    ('Facebook', 'https://www.facebook.com/zoe.compere.1/'),
+    ('LinkedIn', 'https://be.linkedin.com/in/zo%C3%A9-comp%C3%A8re-3a22b3328'),
 )
 
 DEFAULT_PAGINATION = False
